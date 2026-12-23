@@ -18,7 +18,8 @@ something else. For what I build now, see [my profile](https://github.com/Jordan
 
 ## Run one
 
-Each project is separate. The ones with a server need two terminals, one for the server and
+You need Node.js 20.19 or newer in the 20 series, or 22.12 or newer. Each project is
+separate. The ones with a server need two terminals, one for the server and
 one for the web page. Install the packages in each folder before you start it.
 
 | Project | Server | Web page |
